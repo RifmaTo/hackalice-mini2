@@ -1,8 +1,8 @@
 # HackAlice Mini 2
 
-[English](#english)
+HackAlice Mini 2 добавляет разговор с Gemini или GPT-OSS в Яндекс Станцию Мини 2 с часами, чтобы с одной колонки можно было и поболтать с памятью о предыдущих репликах, и управлять музыкой и умным домом. Вы обращаетесь к Алисе как обычно. Яндекс распознаёт речь, Quasar Bridge на колонке передаёт бытовую команду штатной Алисе, а разговорный вопрос — через адаптер Vercel выбранной модели. Яндекс озвучивает ответ, а Bridge сохраняет модель и историю для следующей реплики.
 
-«Алиса, включи кондиционер» выполняет штатный умный дом Яндекса. «Алиса, придумай имя для моего робота» запускает разговор с Gemini или GPT-OSS. Оба сценария работают через микрофон и динамик Яндекс Станции Мини 2 с часами, с обычным обращением «Алиса».
+**[Путь установки: доступ root → YAM → Bridge → проверка голосом](docs/setup.ru.md)** · [English](#english)
 
 ### Как устроен разговор
 
@@ -27,7 +27,9 @@
 
 ### English
 
-HackAlice Mini 2 adds conversational AI to a Yandex Station Mini 2 with a clock. Ask Alice to turn on an air conditioner and Yandex handles the device. Ask for a name for your robot and Gemini or GPT-OSS answers through the same speaker. The wake word stays “Alice”.
+HackAlice Mini 2 lets a Yandex Station Mini 2 with a clock carry on a conversation with Gemini or GPT-OSS while Alice handles music and smart-home controls. Yandex recognizes speech, Quasar Bridge on the speaker routes each request, and a Vercel adapter calls the selected model. Yandex reads the answer aloud. Bridge keeps the model and recent turns together so you can continue the conversation.
+
+[Setup guide for owners](docs/setup.en.md)
 
 Yandex provides speech recognition and synthesis. Quasar Bridge runs on the speaker and routes music, volume, time, timers and device controls to Alice. Action rules and a classifier handle smart-home commands without a list of device names. A dedicated mode passes voice-profile enrollment turns to Yandex.
 
