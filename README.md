@@ -4,6 +4,8 @@ HackAlice Mini 2 добавляет разговор с Gemini или GPT-OSS в
 
 **[Путь установки: доступ root → YAM → Bridge → проверка голосом](docs/setup.ru.md)** · [English](#english)
 
+**История разработки и проверенные результаты:** [русский журнал проекта](docs/project-history.ru.md) · [FckCensor: состояние исследования](docs/fckcensor-status.ru.md)
+
 ### Как устроен разговор
 
 Яндекс распознаёт речь. Quasar Bridge на колонке выбирает маршрут. Музыка, громкость, время, таймеры и команды устройствам остаются у Алисы. Для умного дома используются общие правила по действию и классификатор, поэтому перечислять каждую розетку или кондиционер по имени не требуется. Для знакомства по голосу предусмотрен отдельный режим передачи реплик Яндексу.
@@ -30,6 +32,8 @@ HackAlice Mini 2 добавляет разговор с Gemini или GPT-OSS в
 HackAlice Mini 2 lets a Yandex Station Mini 2 with a clock carry on a conversation with Gemini or GPT-OSS while Alice handles music and smart-home controls. Yandex recognizes speech, Quasar Bridge on the speaker routes each request, and a Vercel adapter calls the selected model. Yandex reads the answer aloud. Bridge keeps the model and recent turns together so you can continue the conversation.
 
 [Setup guide for owners](docs/setup.en.md)
+
+Development history and verified results are documented in Russian: [project history](docs/project-history.ru.md) and [FckCensor research status](docs/fckcensor-status.ru.md).
 
 Yandex provides speech recognition and synthesis. Quasar Bridge runs on the speaker and routes music, volume, time, timers and device controls to Alice. Action rules and a classifier handle smart-home commands without a list of device names. A dedicated mode passes voice-profile enrollment turns to Yandex.
 
